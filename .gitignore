@@ -1,8 +1,13 @@
-
 # 前端依赖和构建结果
 node_modules/
 dist/
 dist-ssr/
+tmp/
+out-tsc/
+bazel-out/
+.angular/cache/
+.sass-cache/
+typings/
 *.local
 
 # Python 虚拟环境和缓存
@@ -18,7 +23,7 @@ target/
 .mvn/timing.properties
 HELP.md
 
-# Java IDE / 工具缓存
+# IDE / 工具缓存
 .apt_generated
 .classpath
 .factorypath
@@ -27,6 +32,7 @@ HELP.md
 .springBeans
 .sts4-cache/
 .idea/
+.c9/
 *.iws
 *.iml
 *.ipr
@@ -35,6 +41,8 @@ HELP.md
 *.njsproj
 *.sln
 *.sw?
+*.launch
+*.sublime-workspace
 
 # NetBeans
 nbproject/private/
@@ -59,8 +67,18 @@ lerna-debug.log*
 
 # VS Code
 .vscode/*
-!.vscode/extensions.json
+!.vscode/settings.json
 !.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/mcp.json
+.history/
 
-# macOS
+# 测试和临时文件
+coverage/
+__screenshots__/
+connect.lock
+
+# 系统文件
 .DS_Store
+Thumbs.db
