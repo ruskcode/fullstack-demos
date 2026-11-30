@@ -1,0 +1,22 @@
+definitions:
+  main.MessageResponse:
+    properties:
+      message:
+        type: string
+    type: object
+info:
+  contact: {}
+  title: Go Demo API
+  version: "1.0"
+paths:
+  /api/message:
+    get:
+      produces:
+      - application/json
+      responses:
+        "200":
+          description: OK
+          schema:
+            $ref: '#/definitions/main.MessageResponse'
+      summary: 获取后端消息
+swagger: "2.0"
